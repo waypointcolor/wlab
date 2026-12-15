@@ -11,6 +11,7 @@ abstract: >-
 authors:
   - family-names: Derhak
     given-names: Maxim W.
+    orcid: "https://orcid.org/0000-0002-5986-7667"
 version: 0.1.0
 repository-code: "https://github.com/waypointcolor/wlab"
 url: "https://waypointcolor.github.io/wpt-onramp/labs/start.html"
@@ -31,6 +32,7 @@ references:
     authors:
       - family-names: Derhak
         given-names: Maxim W.
+        orcid: "https://orcid.org/0000-0002-5986-7667"
       - family-names: Berns
         given-names: Roy S.
     journal: "Color Research & Application"
@@ -45,6 +47,7 @@ references:
     authors:
       - family-names: Derhak
         given-names: Maxim W.
+        orcid: "https://orcid.org/0000-0002-5986-7667"
       - family-names: Berns
         given-names: Roy S.
     journal: "Color Research & Application"
@@ -59,4 +62,5 @@ references:
     authors:
       - family-names: Derhak
         given-names: Maxim W.
+        orcid: "https://orcid.org/0000-0002-5986-7667"
     repository-code: "https://github.com/waypointcolor/wpt-onramp"
