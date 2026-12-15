@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use wlab, please cite it as below, and the Wpt and WLab papers for the method."
+type: software
+title: "wlab: Wpt, WLab and material adjustment transforms in TypeScript"
+abstract: >-
+  A TypeScript implementation, with no dependencies, of Wpt (Waypoint) and WLab (Waypoint Lab), coordinates
+  for the color of a material rather than for how it measures under one light for one observer: the Wpt
+  normalization of any observer and light, WLab and LSWLab, material adjustment transforms (MATs) and CATs,
+  CIELAB and CIEDE2000, CAM16-UCS and the CIE 2006 observer model, tested against the Python reference
+  implementation. It runs the Waypoint Labs and the robustness report.
+authors:
+  - family-names: Derhak
+    given-names: Maxim W.
+version: 0.1.0
+repository-code: "https://github.com/waypointcolor/wlab"
+url: "https://waypointcolor.github.io/wpt-onramp/labs/start.html"
+license:
+  - BSD-3-Clause
+  - CC-BY-SA-4.0
+keywords:
+  - color science
+  - colorimetry
+  - material color equivalency
+  - Wpt
+  - WLab
+  - material adjustment transform
+  - TypeScript
+references:
+  - type: article
+    title: "Introducing Wpt (Waypoint): a color equivalency representation for defining a material adjustment transform"
+    authors:
+      - family-names: Derhak
+        given-names: Maxim W.
+      - family-names: Berns
+        given-names: Roy S.
+    journal: "Color Research & Application"
+    year: 2015
+    volume: 40
+    issue: "6"
+    start: 535
+    end: 549
+    doi: "10.1002/col.21928"
+  - type: article
+    title: "Introducing WLab: going from Wpt (Waypoint) to a uniform material color equivalency space"
+    authors:
+      - family-names: Derhak
+        given-names: Maxim W.
+      - family-names: Berns
+        given-names: Roy S.
+    journal: "Color Research & Application"
+    year: 2015
+    volume: 40
+    issue: "6"
+    start: 550
+    end: 563
+    doi: "10.1002/col.21933"
+  - type: software
+    title: "Wpt and WLab: Color Without the Fine Print (guide and companion package)"
+    authors:
+      - family-names: Derhak
+        given-names: Maxim W.
+    repository-code: "https://github.com/waypointcolor/wpt-onramp"

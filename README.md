@@ -92,6 +92,11 @@ resampling and the guide's sanity checks, all within 10<sup>−9</sup>. `src/dat
 - M. W. Derhak, *Spectrally Based Material Color Equivalency: Modeling and Manipulation*, PhD dissertation,
   Rochester Institute of Technology, 2015.
 
+To cite `wlab`, see `CITATION.cff`. Questions and worked answers in plain text, with values to check an implementation
+against, are in the companion package's
+[FAQ.md](https://waypointcolor.github.io/wpt-onramp/FAQ.md), and an index of everything for tools and AI agents in its
+[llms.txt](https://waypointcolor.github.io/wpt-onramp/llms.txt).
+
 ## License
 
 The code is under the BSD 3-Clause License (`LICENSE`). The CIE data in `src/data.ts` are under CC BY-SA 4.0, and the

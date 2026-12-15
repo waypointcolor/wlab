@@ -66,6 +66,67 @@
   .hero p.note { max-width: none; }
   @media (max-width: 640px) { .hero .pair, .hero .small { grid-template-columns: 1fr; } }
 </style>
+<link rel="alternate" type="text/markdown" href="WLab-Color-Without-the-Fine-Print.md" title="The guide in Markdown">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://waypointcolor.github.io/wpt-onramp/#site",
+      "name": "Waypoint color: Wpt and WLab",
+      "url": "https://waypointcolor.github.io/wpt-onramp/",
+      "description": "Wpt and WLab describe the color of a material for every light and observer: a guide, browser labs, a robustness report and code.",
+      "author": { "@id": "https://waypointcolor.github.io/wpt-onramp/#author" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://waypointcolor.github.io/wpt-onramp/#author",
+      "name": "Maxim W. Derhak"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://waypointcolor.github.io/wpt-onramp/#guide",
+      "headline": "Wpt and WLab: Color Without the Fine Print",
+      "alternativeHeadline": "An Onramp to Material Color Equivalency",
+      "author": { "@id": "https://waypointcolor.github.io/wpt-onramp/#author" },
+      "datePublished": "2026-10-22",
+      "dateModified": "2026-11-23",
+      "inLanguage": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": ["Wpt (Waypoint)", "WLab (Waypoint Lab)", "material color equivalency", "material adjustment transform", "color difference", "metamerism", "color inconstancy"],
+      "encoding": [
+        { "@type": "MediaObject", "contentUrl": "https://waypointcolor.github.io/wpt-onramp/WLab-Color-Without-the-Fine-Print.pdf", "encodingFormat": "application/pdf" },
+        { "@type": "MediaObject", "contentUrl": "https://waypointcolor.github.io/wpt-onramp/WLab-Color-Without-the-Fine-Print.md", "encodingFormat": "text/markdown" }
+      ],
+      "citation": [
+        { "@type": "ScholarlyArticle", "name": "Introducing Wpt (Waypoint): a color equivalency representation for defining a material adjustment transform", "sameAs": "https://doi.org/10.1002/col.21928" },
+        { "@type": "ScholarlyArticle", "name": "Introducing WLab: going from Wpt (Waypoint) to a uniform material color equivalency space", "sameAs": "https://doi.org/10.1002/col.21933" },
+        { "@type": "ScholarlyArticle", "name": "Waypoint shift manifolds for object color evaluation and comparison", "sameAs": "https://doi.org/10.1002/col.22477" },
+        { "@type": "ScholarlyArticle", "name": "Wpt (waypoint) shift manifold difference metrics for evaluation of varying observing-condition (observer + illuminant) metamerism and color inconstancy", "sameAs": "https://doi.org/10.1002/col.22554" }
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "wlab",
+      "description": "TypeScript implementation of Wpt, WLab, LSWLab, material adjustment transforms, CATs, CIELAB and CIEDE2000, with no dependencies.",
+      "codeRepository": "https://github.com/waypointcolor/wlab",
+      "programmingLanguage": "TypeScript",
+      "license": "https://opensource.org/licenses/BSD-3-Clause",
+      "author": { "@id": "https://waypointcolor.github.io/wpt-onramp/#author" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "wpt-onramp, the companion package",
+      "description": "Octave toolbox, Python module and Excel workbooks for the Wpt normalization, WLab, MATs and the robustness report.",
+      "codeRepository": "https://github.com/waypointcolor/wpt-onramp",
+      "programmingLanguage": ["Octave", "Python"],
+      "license": "https://opensource.org/licenses/BSD-3-Clause",
+      "author": { "@id": "https://waypointcolor.github.io/wpt-onramp/#author" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <main>
@@ -202,6 +263,9 @@ const d = deltaEWlab(store.wlabOf(standard), store.wlabOf(sample));   // spectra
 rgbToWlab([0.2, 0.6, 0.3], 'display-p3');              // a display color, through D65</pre>
   <p class="note">A display color is not a material: in WLab it stands for the material that would give the same numbers
   under D65. The guide's Technical annex (A.8) maps every equation to its function.</p>
+  <p>In plain text, for tools and AI agents: <a href="llms.txt">llms.txt</a> (what is here, in one page),
+  <a href="FAQ.md">questions and worked answers</a> (with values to check an implementation against),
+  <a href="WLab-Color-Without-the-Fine-Print.md">the guide in Markdown</a>, and <a href="CITATION.cff">how to cite</a>.</p>
 
   <footer>
     <p>ΔE<sub>WLab</sub> predicts the color difference the reference observer (CIE 1931, under illuminant C) would see
